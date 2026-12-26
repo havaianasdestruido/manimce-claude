@@ -3,7 +3,7 @@ const darkCodeTheme = require('prism-react-renderer').themes.dracula;
 /** @type {import('@docusaurus/types').Config} */
 module.exports = {
   title: 'ManimCE Claude', tagline: 'A focused Manim Community Edition reference skill',
-  favicon: 'img/favicon.svg', url: 'https://havaianasdestruido.github.io', baseUrl: '/manimce-claude/docs/',
+  favicon: 'img/favicon.svg', url: 'https://pato.is-a.dev', baseUrl: '/manimce-claude/docs/',
   organizationName: 'havaianasdestruido', projectName: 'manimce-claude', trailingSlash: true,
   onBrokenLinks: 'throw', markdown: {hooks: {onBrokenMarkdownLinks: 'warn'}},
   presets: [['classic', {docs: {routeBasePath: '/', sidebarPath: require.resolve('./sidebars.js'), editUrl: 'https://github.com/havaianasdestruido/manimce-claude/edit/main/docs-site/'}, blog: false, pages: false, theme: {customCss: require.resolve('./src/css/custom.css')}}]],
